@@ -44,3 +44,4 @@ Hay un aviso programado en Claude para cada tanda y otro el miércoles 2 a las 2
 - No se hace la promo. Se sacaron del plan las historias 11 (sábado 20:15) y 36 (miércoles 19:01), las dos `H_Bombita_Shaker_black_2`. Quedan anotadas en `canceladas` dentro de `historias.json`.
 - La historia 6 (video `H_Bombita_Shaker_black`) ya se publicó el viernes a las 20:31 en Instagram y Facebook. Buffer no puede borrar algo publicado, así que hay que borrarla a mano en las apps.
 - El shaker gratis por pack sigue vigente ("Shaker gratis por este pack" o "+ Un Shaker Gratis"). Las historias con ese sello se mantienen. Lo confirmó el usuario el 27-11.
+- Tanda 2 (sábado 28): un reinicio de la sesión la atrasó y se subió a las 21:40. La historia 12 (sábado 20:16, "Compra 2 y te regalamos 1") se saltó porque su hora ya había pasado. Las historias 13 a 20 quedaron en Buffer, 8 por canal.
