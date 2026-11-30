@@ -61,6 +61,6 @@ Hay un aviso programado en Claude para cada tanda y otro el miércoles 2 a las 2
 
 ## Cappuccino sin stock (lunes 30-11)
 - Se sacó la historia 27 (martes 1, 13:00, H_AD_NOV_74 Cappuccino edición limitada) de Instagram y Facebook. En su lugar va H_AD_NOV_choconaranja_1 ("Volvió el stock", hasta 45% OFF) a la misma hora: Instagram `6b0d96a0f261fbd5e943b67d`, Facebook `6b0d96a4e2c26961e1989eff`.
-- La historia 32 (miércoles 2, 8:01, H_BF_2 "Pack con 45% OFF") muestra cuatro frascos de Lean Active y uno es Cappuccino. Está pendiente de que el usuario decida si se cambia.
+- La historia 32 (miércoles 2, 8:01, H_BF_2 "Pack con 45% OFF") muestra cuatro frascos de Lean Active y uno es Cappuccino. El usuario la canceló sin reemplazo y quedó en `canceladas`. A las 8:00 del miércoles sale solo la V7.
 - Las demás historias programadas no muestran Cappuccino.
 - La historia V3 del domingo 29 a las 13:15 falló en Instagram por un error de Buffer con la imagen. En Facebook salió bien. El usuario decidió no republicarla (30-11).

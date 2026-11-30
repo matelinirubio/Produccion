@@ -240,14 +240,6 @@
       "url": "https://lh3.googleusercontent.com/d/1Kzmjrdv9Ul99BYnOljum2X5TpTGcUsY8=w1080-rj"
     },
     {
-      "n": 32,
-      "dueAt": "2026-12-02T08:01:00-03:00",
-      "pieza": "H_BF_2 · Pack 45% OFF proteína (verde)",
-      "tipo": "image",
-      "drive_id": "1u2R-x2k6-yBKG1AVQtK0uHUxrIWLmv0g",
-      "url": "https://lh3.googleusercontent.com/d/1u2R-x2k6-yBKG1AVQtK0uHUxrIWLmv0g=w1080-rj"
-    },
-    {
       "n": 33,
       "dueAt": "2026-12-02T13:00:00-03:00",
       "pieza": "H_AD_NOV_88 · ¿Haciendo un cambio? 45% OFF",
@@ -306,6 +298,15 @@
       "dueAt": "2026-12-02T19:01:00-03:00",
       "pieza": "H_Bombita_Shaker_black_2 · Shaker gratis sobre $20.000",
       "motivo": "Se canceló la promo del shaker gratis (bombita), 27-11-2026"
+    },
+    {
+      "n": 32,
+      "dueAt": "2026-12-02T08:01:00-03:00",
+      "pieza": "H_BF_2 · Pack 45% OFF proteína (verde)",
+      "tipo": "image",
+      "drive_id": "1u2R-x2k6-yBKG1AVQtK0uHUxrIWLmv0g",
+      "url": "https://lh3.googleusercontent.com/d/1u2R-x2k6-yBKG1AVQtK0uHUxrIWLmv0g=w1080-rj",
+      "motivo": "Cancelada por el usuario el 30-11: muestra un frasco de Cappuccino, que no tiene stock"
     }
   ]
 }
