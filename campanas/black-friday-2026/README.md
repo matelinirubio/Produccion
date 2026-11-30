@@ -14,7 +14,7 @@ El plan de Buffer permite máximo 10 posts programados por canal, así que las h
 |---|---|---|---|
 | 1 | 1–10 | vie 27, 9:15 → sáb 28, 16:31 | jue 26 en la noche (hecho) |
 | 2 | 11–20 | sáb 28, 20:15 → lun 30, 8:31 | sáb 28, 18:00 (antes 16:45; se movió por las historias de Chocolate Naranja) |
-| 3 | 21–30 | lun 30, 12:45 → mar 1, 20:46 | lun 30, 8:45 |
+| 3 | 21–30 | lun 30, 12:45 → mar 1, 20:46 | lun 30, 10:15 (antes 8:45; se movió por el lanzamiento de AD_NOV_90) |
 | 4 | 31–38 | mié 2, 8:00 → mié 2, 21:31 | mar 1, 21:00 |
 
 Hay un aviso programado en Claude para cada tanda y otro el miércoles 2 a las 21:50 para revisar que todo haya salido.
@@ -45,3 +45,15 @@ Hay un aviso programado en Claude para cada tanda y otro el miércoles 2 a las 2
 - La historia 6 (video `H_Bombita_Shaker_black`) ya se publicó el viernes a las 20:31 en Instagram y Facebook. Buffer no puede borrar algo publicado, así que hay que borrarla a mano en las apps.
 - El shaker gratis por pack sigue vigente ("Shaker gratis por este pack" o "+ Un Shaker Gratis"). Las historias con ese sello se mantienen. Lo confirmó el usuario el 27-11.
 - Tanda 2 (sábado 28): un reinicio de la sesión la atrasó y se subió a las 21:40. La historia 12 (sábado 20:16, "Compra 2 y te regalamos 1") se saltó porque su hora ya había pasado. Las historias 13 a 20 quedaron en Buffer, 8 por canal.
+
+## Lanzamiento AD_NOV_90 (lunes 30-11, 10:00)
+- Video de los cofundadores (19 s) invitando al Black Friday: 3x2 en proteínas con shaker gratis y 3x2 en creatina.
+- Se usó la versión vertical `H_AD_NOV_90` (9:16, id `1_NaS1J-NCofGJ2jWXE-K55HTsIDltk--`) en vez de la 4:5 (`AD_NOV_90`, id `1cF1rBlZ8LgN5IuPi_3oXBuprIDEedIia`).
+- Copy B, elegido por el usuario:
+  > 3x2 en proteínas + shaker gratis 🎁
+  > 3x2 en creatina 💪
+  > Así de simple es nuestro Black Friday. Quedan 3 días, hasta el miércoles 2/12 🖤🍏
+  > Link en la bio
+- En Facebook la última línea es `👉 https://www.cascarafoods.cl`.
+- Buffer: Instagram reel `6b0cdd20ccd8867028508d57`, Facebook `6b0cdd3cf3fb6202568c193b`, TikTok `6b0cdd4129c771e720fc77b6`.
+- El aviso de la tanda 3 se movió a las 10:15 para no quitarle cupos a las historias, y revisa también que estos tres posts hayan salido.
