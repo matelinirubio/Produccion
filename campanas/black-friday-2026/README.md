@@ -58,3 +58,8 @@ Hay un aviso programado en Claude para cada tanda y otro el miércoles 2 a las 2
 - Buffer: Instagram reel `6b0cdd20ccd8867028508d57`, Facebook `6b0cdd3cf3fb6202568c193b`, TikTok `6b0cdd4129c771e720fc77b6`.
 - El aviso de la tanda 3 se movió a las 10:15 para no quitarle cupos a las historias, y revisa también que estos tres posts hayan salido.
 - Tanda 3 (lunes 30): el aviso corrió a las 10:19 y un reinicio de la sesión cortó la subida. Se revisó Buffer antes de reintentar y se terminó a las 12:24, sin duplicados. Quedaron las historias 21 a 30, 10 por canal. El lanzamiento de AD_NOV_90 salió bien en las tres redes: TikTok 10:04, Facebook 10:02 e Instagram 10:03.
+
+## Cappuccino sin stock (lunes 30-11)
+- Se sacó la historia 27 (martes 1, 13:00, H_AD_NOV_74 Cappuccino edición limitada) de Instagram y Facebook. En su lugar va H_AD_NOV_choconaranja_1 ("Volvió el stock", hasta 45% OFF) a la misma hora: Instagram `6b0d96a0f261fbd5e943b67d`, Facebook `6b0d96a4e2c26961e1989eff`.
+- La historia 32 (miércoles 2, 8:01, H_BF_2 "Pack con 45% OFF") muestra cuatro frascos de Lean Active y uno es Cappuccino. Está pendiente de que el usuario decida si se cambia.
+- Las demás historias programadas no muestran Cappuccino.
