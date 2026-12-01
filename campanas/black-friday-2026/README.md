@@ -74,6 +74,7 @@ Hay un aviso programado en Claude para cada tanda y otro el miércoles 2 a las 2
 - Versiones con timer (`barritas/H_BARRITAS_BF_timer_*.jpg`, generadas con `herramientas/historia_con_timer.py`): la misma estática con una tarjeta "Solo hoy · termina en HH:00:00". La foto baja 70 px para dar espacio. El usuario las aprobó el 30-11. Están en Drive, carpeta `H_BF_variaciones`:
   - 12 h: `1PxYg17ZSKnR1aQRFn0NlkEAlxyjDEMqf`, a las 11:59. Programada.
   - 6 h: `1AxUJ5niokAJmtR0_lAbUBKepNbtSHjk7`, a las 17:59. Programada.
-  - 3 h: `1Fqi6E7ACdHbONGu1n93vTzN3tnjaMu6q`, a las 20:59. La sube el aviso del martes a las 9:10.
-  - 1 h: `1IKsqjz9gqm62FxGRjQMp58o1Ybt2X1ux`, a las 22:59. La sube el aviso del martes a las 9:10.
+  - 3 h: `1Fqi6E7ACdHbONGu1n93vTzN3tnjaMu6q`, a las 20:59. Programada el martes a las 11:06 (Instagram `6b0ed444f6f1d8b2076acb31`, Facebook `6b0ed452982df3dcd07541fb`).
+  - 1 h: `1IKsqjz9gqm62FxGRjQMp58o1Ybt2X1ux`, a las 22:59. Programada el martes a las 11:06 (Instagram `6b0ed4580cb50d1fb706997e`, Facebook `6b0ed46632b756e5b3ba333c`).
 - Cupos: el lunes en la noche quedaron 10 de 10 por canal. Las de 20:59 y 22:59 entran después de que salgan las de la mañana.
+- Martes 1: el video del founder (9:00) y la estática (9:01) salieron sin error en Instagram y Facebook, igual que las historias de las 8:00 y 8:01. El aviso de las 9:10 corrió tarde por un reinicio; los timers de 20:59 y 22:59 quedaron programados a las 11:06, sin duplicados (se revisó Buffer antes de reintentar).
