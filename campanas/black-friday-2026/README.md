@@ -64,3 +64,12 @@ Hay un aviso programado en Claude para cada tanda y otro el miércoles 2 a las 2
 - La historia 32 (miércoles 2, 8:01, H_BF_2 "Pack con 45% OFF") muestra cuatro frascos de Lean Active y uno es Cappuccino. El usuario la canceló sin reemplazo y quedó en `canceladas`. A las 8:00 del miércoles sale solo la V7.
 - Las demás historias programadas no muestran Cappuccino.
 - La historia V3 del domingo 29 a las 13:15 falló en Instagram por un error de Buffer con la imagen. En Facebook salió bien. El usuario decidió no republicarla (30-11).
+
+## Bombita barritas gratis (martes 1-12, 9:00 a 23:59)
+- La promo: una caja de barritas antioxidantes Núva Oxi gratis en compras sobre $20.000, solo el martes 1.
+- Piezas del equipo (Drive, carpeta de Marissa):
+  - `H_BOMBITA BARRITAS.mp4` (founder, 5,7 s, id `1-B7c7LdUw_UghPILACQoKLSux03f0Mc-`)
+  - `H_BARRITAS_BF_.jpg` (estática 4500×8000, id `1wA2622cbPTlhZ6Hez_xrWXvVCF6alqZs`)
+- Programadas tal cual en Instagram y Facebook como historia: el video a las 9:00 y la estática a las 9:01.
+- Versiones con timer (`barritas/H_BARRITAS_BF_timer_*.jpg`, generadas con `herramientas/historia_con_timer.py`): la misma estática con una tarjeta "Solo hoy · termina en HH:00:00". La foto baja 70 px para dar espacio. Propuesta: 11:59 (12 h), 17:59 (6 h), 20:59 (3 h) y 22:59 (última hora). Pendientes de aprobación.
+- Cupos: con estas cuatro quedan 8 por canal el martes. Las de 11:59 y 17:59 caben altiro; las de 20:59 y 22:59 se suben después de las 9:05, cuando ya salieron las de la mañana.
