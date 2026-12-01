@@ -71,5 +71,9 @@ Hay un aviso programado en Claude para cada tanda y otro el miércoles 2 a las 2
   - `H_BOMBITA BARRITAS.mp4` (founder, 5,7 s, id `1-B7c7LdUw_UghPILACQoKLSux03f0Mc-`)
   - `H_BARRITAS_BF_.jpg` (estática 4500×8000, id `1wA2622cbPTlhZ6Hez_xrWXvVCF6alqZs`)
 - Programadas tal cual en Instagram y Facebook como historia: el video a las 9:00 y la estática a las 9:01.
-- Versiones con timer (`barritas/H_BARRITAS_BF_timer_*.jpg`, generadas con `herramientas/historia_con_timer.py`): la misma estática con una tarjeta "Solo hoy · termina en HH:00:00". La foto baja 70 px para dar espacio. Propuesta: 11:59 (12 h), 17:59 (6 h), 20:59 (3 h) y 22:59 (última hora). Pendientes de aprobación.
-- Cupos: con estas cuatro quedan 8 por canal el martes. Las de 11:59 y 17:59 caben altiro; las de 20:59 y 22:59 se suben después de las 9:05, cuando ya salieron las de la mañana.
+- Versiones con timer (`barritas/H_BARRITAS_BF_timer_*.jpg`, generadas con `herramientas/historia_con_timer.py`): la misma estática con una tarjeta "Solo hoy · termina en HH:00:00". La foto baja 70 px para dar espacio. El usuario las aprobó el 30-11. Están en Drive, carpeta `H_BF_variaciones`:
+  - 12 h: `1PxYg17ZSKnR1aQRFn0NlkEAlxyjDEMqf`, a las 11:59. Programada.
+  - 6 h: `1AxUJ5niokAJmtR0_lAbUBKepNbtSHjk7`, a las 17:59. Programada.
+  - 3 h: `1Fqi6E7ACdHbONGu1n93vTzN3tnjaMu6q`, a las 20:59. La sube el aviso del martes a las 9:10.
+  - 1 h: `1IKsqjz9gqm62FxGRjQMp58o1Ybt2X1ux`, a las 22:59. La sube el aviso del martes a las 9:10.
+- Cupos: el lunes en la noche quedaron 10 de 10 por canal. Las de 20:59 y 22:59 entran después de que salgan las de la mañana.
