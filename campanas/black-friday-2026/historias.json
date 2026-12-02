@@ -258,11 +258,11 @@
     {
       "n": 35,
       "dueAt": "2026-12-02T19:00:00-03:00",
-      "pieza": "H_AD_NOV_100 · El precio más bajo · video",
+      "pieza": "H_AD_NOV_90 · Video de los founders (vertical), reemplaza a H_AD_NOV_100 por mostrar Cappuccino",
       "tipo": "video",
-      "drive_id": "1fn2EPIERN8TfNVSD17lT-kQABI6MTpka",
-      "url": "https://drive.usercontent.google.com/download?id=1fn2EPIERN8TfNVSD17lT-kQABI6MTpka&export=download&confirm=t",
-      "estado": "no subida: el video muestra un frasco de Cappuccino (sin stock). Pendiente de que el usuario decida"
+      "drive_id": "1_NaS1J-NCofGJ2jWXE-K55HTsIDltk--",
+      "url": "https://drive.usercontent.google.com/download?id=1_NaS1J-NCofGJ2jWXE-K55HTsIDltk--&export=download&confirm=t",
+      "pieza_original": "H_AD_NOV_100 · El precio más bajo · video"
     },
     {
       "n": 37,

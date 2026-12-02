@@ -82,5 +82,5 @@ Hay un aviso programado en Claude para cada tanda y otro el miércoles 2 a las 2
 ## Tanda 4 (miércoles 2-12)
 - Antes de subirla se revisó Buffer: las historias de la tanda 3, las de barritas y la 27 (Chocolate Naranja) salieron sin error. El único error de toda la campaña sigue siendo la V3 de Instagram del domingo 29, que no se republicó por decisión del usuario.
 - Subidas a Instagram y Facebook (5 por canal): 31 V7 8:00, 33 H_AD_NOV_88 13:00, 34 H_BF_5 13:01, 37 V8 21:30 y 38 H_AD_NOV_87 21:31. Se revisaron los frascos en alta resolución y ninguna muestra Cappuccino.
-- No se subió la 35 (H_AD_NOV_100, video de las 19:00): en la grilla de sabores del comienzo aparece un frasco de Lean Active sabor Cappuccino. Está pendiente de que el usuario decida.
+- La 35 (H_AD_NOV_100, video de las 19:00) no se subió porque en la grilla de sabores del comienzo aparece un frasco de Lean Active sabor Cappuccino. El usuario pidió reemplazarla y en su lugar va el video vertical de los founders (H_AD_NOV_90, sin Cappuccino; se revisaron los frascos cuadro a cuadro): Instagram `6b0f7ec54d8d8b8a7355d9da`, Facebook `6b0f7ef54d8d8b8a7355e900`.
 - Varios reinicios de la sesión cortaron la subida. Se revisó Buffer antes de cada reintento y no quedaron duplicados.
