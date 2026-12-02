@@ -15,7 +15,7 @@ El plan de Buffer permite máximo 10 posts programados por canal, así que las h
 | 1 | 1–10 | vie 27, 9:15 → sáb 28, 16:31 | jue 26 en la noche (hecho) |
 | 2 | 11–20 | sáb 28, 20:15 → lun 30, 8:31 | sáb 28, 18:00 (antes 16:45; se movió por las historias de Chocolate Naranja) |
 | 3 | 21–30 | lun 30, 12:45 → mar 1, 20:46 | lun 30, 10:15 (antes 8:45; se movió por el lanzamiento de AD_NOV_90) |
-| 4 | 31–38 | mié 2, 8:00 → mié 2, 21:31 | mar 1, 21:00 |
+| 4 | 31–38 | mié 2, 8:00 → mié 2, 21:31 | mar 1, 21:00 (se subió a las 23:11 por reinicios de la sesión) |
 
 Hay un aviso programado en Claude para cada tanda y otro el miércoles 2 a las 21:50 para revisar que todo haya salido.
 
@@ -78,3 +78,9 @@ Hay un aviso programado en Claude para cada tanda y otro el miércoles 2 a las 2
   - 1 h: `1IKsqjz9gqm62FxGRjQMp58o1Ybt2X1ux`, a las 22:59. Programada el martes a las 11:06 (Instagram `6b0ed4580cb50d1fb706997e`, Facebook `6b0ed46632b756e5b3ba333c`).
 - Cupos: el lunes en la noche quedaron 10 de 10 por canal. Las de 20:59 y 22:59 entran después de que salgan las de la mañana.
 - Martes 1: el video del founder (9:00) y la estática (9:01) salieron sin error en Instagram y Facebook, igual que las historias de las 8:00 y 8:01. El aviso de las 9:10 corrió tarde por un reinicio; los timers de 20:59 y 22:59 quedaron programados a las 11:06, sin duplicados (se revisó Buffer antes de reintentar).
+
+## Tanda 4 (miércoles 2-12)
+- Antes de subirla se revisó Buffer: las historias de la tanda 3, las de barritas y la 27 (Chocolate Naranja) salieron sin error. El único error de toda la campaña sigue siendo la V3 de Instagram del domingo 29, que no se republicó por decisión del usuario.
+- Subidas a Instagram y Facebook (5 por canal): 31 V7 8:00, 33 H_AD_NOV_88 13:00, 34 H_BF_5 13:01, 37 V8 21:30 y 38 H_AD_NOV_87 21:31. Se revisaron los frascos en alta resolución y ninguna muestra Cappuccino.
+- No se subió la 35 (H_AD_NOV_100, video de las 19:00): en la grilla de sabores del comienzo aparece un frasco de Lean Active sabor Cappuccino. Está pendiente de que el usuario decida.
+- Varios reinicios de la sesión cortaron la subida. Se revisó Buffer antes de cada reintento y no quedaron duplicados.
