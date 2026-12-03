@@ -84,3 +84,12 @@ Hay un aviso programado en Claude para cada tanda y otro el miércoles 2 a las 2
 - Subidas a Instagram y Facebook (5 por canal): 31 V7 8:00, 33 H_AD_NOV_88 13:00, 34 H_BF_5 13:01, 37 V8 21:30 y 38 H_AD_NOV_87 21:31. Se revisaron los frascos en alta resolución y ninguna muestra Cappuccino.
 - La 35 (H_AD_NOV_100, video de las 19:00) no se subió porque en la grilla de sabores del comienzo aparece un frasco de Lean Active sabor Cappuccino. El usuario pidió reemplazarla y en su lugar va el video vertical de los founders (H_AD_NOV_90, sin Cappuccino; se revisaron los frascos cuadro a cuadro): Instagram `6b0f7ec54d8d8b8a7355d9da`, Facebook `6b0f7ef54d8d8b8a7355e900`.
 - Varios reinicios de la sesión cortaron la subida. Se revisó Buffer antes de cada reintento y no quedaron duplicados.
+
+## Cierre (miércoles 2-12, revisión de las 21:51)
+- El plan tiene 34 historias válidas, sin contar las 4 canceladas (6, 11, 32 y 36).
+- Facebook: salieron 33 de 34. Instagram: salieron 32 de 34.
+- La 12 (sábado 28, 20:16) se saltó en los dos canales porque se pasó su hora por un reinicio.
+- La 15 (V3, domingo 29, 13:15) falló solo en Instagram por un error de Buffer con la imagen. El usuario decidió no republicarla.
+- La 35 salió con el video de los founders en vez de H_AD_NOV_100, que mostraba Cappuccino.
+- Además del plan salieron sin error en Instagram y Facebook las historias de Chocolate Naranja (4) y de la bombita de barritas (6). En el feed salieron el reel de inicio y el lanzamiento de AD_NOV_90, este último también en TikTok.
+- La historia 6 (bombita del shaker) se publicó el viernes 27 antes de cancelarse; hay que borrarla a mano si sigue arriba (ya expiró como historia a las 24 h).
