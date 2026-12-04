@@ -27,8 +27,8 @@ SUBTEMAS = {
 FORMATOS = ["Comparación", "Ranking", "Explicación visual", "Mito vs realidad", "Tips o lista", "Receta",
             "Persona a cámara", "Detrás de escena", "Meme sketch o tendencia", "Entrevista en la calle",
             "Testimonio o UGC", "Pieza de producto", "Anuncio de promo"]
-PENDIENTES_SUBTEMA = {"Gases y digestión"}
-PENDIENTES_FORMATO = {"Persona a cámara", "Entrevista en la calle"}
+PENDIENTES_SUBTEMA = set()  # "Gases y digestión" aprobado el 4-12-2026
+PENDIENTES_FORMATO = set()  # "Persona a cámara" y "Entrevista en la calle" aprobados el 4-12-2026
 CONFIANZA = ["Alta", "Media", "Baja"]
 CLAS = ["titulo", "rama", "subtema", "subtema_propuesto", "formato", "formato_propuesto",
         "rama_alternativa", "confianza", "notas"]

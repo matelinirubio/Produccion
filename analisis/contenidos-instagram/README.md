@@ -15,3 +15,7 @@ Clasifica los posts y reels de @cascarafoods del 4-12-2023 al 4-12-2026 en rama 
 
 ## Métricas disponibles
 La API de Meta solo entrega likes y comentarios de los posts orgánicos; alcance, guardados y compartidos no están disponibles. Como la cuenta creció en 3 años, cada post se compara con la mediana de su trimestre.
+
+## Correcciones pendientes en Notion (se hacen al final)
+- Quitar "Subtema nuevo" / "Formato nuevo" en los posts con "Gases y digestión", "Persona a cámara" o "Entrevista en la calle": esos criterios ya están aprobados.
+- Post 18109322752501825 (1 año SuperGreens, 2025-Q2): el campo Texto tiene un "¿Ya conoces?" que no está en el original.
