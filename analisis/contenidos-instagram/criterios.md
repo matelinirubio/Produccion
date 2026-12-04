@@ -55,3 +55,11 @@ En los carruseles solo se ve la primera lámina. En los reels se ven 6 cuadros d
 | Récord en la calle: "¿cuántos peítos son normales?" con el dato | Educación (alt. Storytime) | Gases y digestión | Entrevista en la calle | Lo que se lleva quien lo ve es el dato |
 | "¡Llegó Azana KIDS!", carrusel con el producto y la etiqueta NUEVO | Fuera del árbol | Producto | Pieza de producto | Lanzamiento como pieza publicitaria |
 | Los founders con la tendencia "y lo haces realidad" | Storytime (alt. Humor) | Lanzamientos | Meme sketch o tendencia | Lanzamiento contado por el equipo con humor |
+
+## Propuestas ya usadas (reutiliza estos nombres exactos si calzan)
+- Subtemas propuestos:
+  - Tips de conservación de alimentos
+  - Rescate de alimentos y upcycling
+  - Café y energía
+  - Humor de colágeno
+- Formatos propuestos: ninguno todavía.
