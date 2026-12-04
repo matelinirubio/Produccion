@@ -37,6 +37,10 @@ MAPA_SUBTEMA = {
     "Humor de tentaciones y propósitos fit": "Humor de cuerpo, dietas y vida fit",
     "Humor de dietas y ayuno": "Humor de cuerpo, dietas y vida fit",
     "Humor de colágeno": "Humor de cuerpo, dietas y vida fit",
+    "Proteína y creatina": "Suplementos, proteína y colágeno",
+    "Lectura de etiquetas e ingredientes": "Suplementos, proteína y colágeno",
+    "Escala de Bristol": "Digestión: otros temas",
+    "Propósito y hábitos de bienestar": "Energía, hábitos y bienestar",
     "Humor de contingencia chilena": "Humor de actualidad",
     "Humor de compras online": "Humor de actualidad",
 }
