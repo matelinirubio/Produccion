@@ -16,8 +16,8 @@ Clasifica los posts y reels de @cascarafoods del 4-12-2023 al 4-12-2026 en rama 
 ## Métricas disponibles
 La API de Meta solo entrega likes y comentarios de los posts orgánicos; alcance, guardados y compartidos no están disponibles. Como la cuenta creció en 3 años, cada post se compara con la mediana de su trimestre.
 
-## Correcciones pendientes en Notion (se hacen al final)
-- Quitar "Subtema nuevo" / "Formato nuevo" en los posts con "Gases y digestión", "Persona a cámara" o "Entrevista en la calle": esos criterios ya están aprobados.
-- Post 18109322752501825 (1 año SuperGreens, 2025-Q2): el campo Texto tiene un "¿Ya conoces?" que no está en el original.
-- Normalizar el formato de los concursos: 2023-Q4 usó "Pieza de producto" y 2025-Q2 "Anuncio de promo". Unificar en el resumen.
-- 2024-Q2 'Descuentos en Cáscara Cyber': rama alternativa igual a la rama, quitarla en Notion.
+## Correcciones en Notion (hechas el 4-12-2026)
+- Se quitó "Subtema nuevo" / "Formato nuevo" en los posts con "Gases y digestión", "Persona a cámara" o "Entrevista en la calle" (7 páginas), porque esos criterios ya están aprobados.
+- Se corrigió el Texto del post 18109322752501825 (1 año de SuperGreens).
+- Se quitó la rama alternativa duplicada de "Descuentos en Cáscara Cyber" (2024-Q2).
+- El formato de los concursos se unifica como "Concurso o sorteo" en el resumen (`scripts/resumen.py`). En Notion queda tal como lo dejó cada agente.
