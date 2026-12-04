@@ -57,9 +57,10 @@ En los carruseles solo se ve la primera lámina. En los reels se ven 6 cuadros d
 | Los founders con la tendencia "y lo haces realidad" | Storytime (alt. Humor) | Lanzamientos | Meme sketch o tendencia | Lanzamiento contado por el equipo con humor |
 
 ## Propuestas ya usadas (reutiliza estos nombres exactos si calzan)
-- Subtemas propuestos:
-  - Tips de conservación de alimentos
-  - Rescate de alimentos y upcycling
-  - Café y energía
-  - Humor de colágeno
-- Formatos propuestos: ninguno todavía.
+- **Educación:** Mitos de nutrición · Tips de conservación de alimentos · Café y energía · Alimentación consciente y ansiedad · Suplementos según etapa de vida
+- **Storytime:** Vida del equipo
+- **Humor:** Humor de colágeno · Humor de edad y cuerpo · Humor de contingencia chilena
+- **Fuera del árbol:** Puntos de venta (Jumbo, farmacias, tiendas) · Rescate de alimentos y upcycling
+- **Formatos:** Anuncio de punto de venta · Activación en la calle
+
+Si un subtema propuesto pertenece claramente a una rama, pon esa rama. Por ejemplo, "Rescate de alimentos y upcycling" va en la rama donde calce la pieza: en Fuera del árbol si es institucional, y en Storytime si es el origen de la marca contado por el equipo.
