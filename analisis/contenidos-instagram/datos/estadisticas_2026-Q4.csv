@@ -1,5 +1,5 @@
-id,trimestre,fecha,tipo,likes,comentarios,interacciones,mediana_trimestre,indice_trimestre,link,texto
-18178676689434362,2026-Q4,2026-10-07,Carrusel,295,2,297,131.0,2.27,https://www.instagram.com/p/DeMSx3SlAKN/,"Los hábitos se construyen no los primeros días del mes, ni las primeras horas de la mañana. Se construyen cuando decidimos empezar, así sea un miércoles, las 10 de la mañana y solo tengas 7 minutos 💖"
+id,trimestre,fecha,tipo,likes,comentarios,interacciones,mediana_trimestre,indice_trimestre,link,texto,titulo,rama,subtema,subtema_propuesto,formato,formato_propuesto,rama_alternativa,confianza,notas
+18178676689434362,2026-Q4,2026-10-07,Carrusel,295,2,297,131.0,2.27,https://www.instagram.com/p/DeMSx3SlAKN/,"Los hábitos se construyen no los primeros días del mes, ni las primeras horas de la mañana. Se construyen cuando decidimos empezar, así sea un miércoles, las 10 de la mañana y solo tengas 7 minutos 💖",No tiene que ser lunes: empieza el miércoles,Fuera del árbol,,Hábitos y motivación,,Frase motivacional,,Media,"Carrusel con portada de pesa rusa y zapatillas con el texto 'No tiene que ser lunes, empieza el miércoles'. Mensaje motivacional de hábitos sin producto ni tema de nutrición; no calza en ningún subtema existente."
 18221257408341401,2026-Q4,2026-10-15,Reel,54,4,58,131.0,0.44,https://www.instagram.com/reel/Deg2X4fRaHe/,"¿Eres NUEVA tomando fibra? ¿Pasaste de casi cero fibra a 25 g de un día para otro? Puede que tu sistema digestivo no la esté pasando bien 👀
 
 No hace falta llegar a los 25 g a toda velocidad. 
@@ -12,7 +12,7 @@ En lugar de ver los 25 g como una montaña imposible de escalar, inicia con medi
 
 Y cuando sientas que ya lo logró, ¡vuelve a aumentar la cantidad! 
 
-Se trata de pequeños cambios que, al final, suman 💫"
+Se trata de pequeños cambios que, al final, suman 💫",Nueva en fibra: sube de 5 en 5 g,Educación sobre Nutrición,Cómo comer más fibra,,Tips o lista,,,Baja,Sin video disponible; por el texto es un consejo para aumentar la fibra de a poco (5 g por vez) con la analogía de entrenar para correr 5 km. Formato inferido del texto.
 18113825735028169,2026-Q4,2026-10-15,Reel,136,6,142,131.0,1.08,https://www.instagram.com/reel/Deg2X4fRaHe/,"25g de fibra al día parece un meta difícil... hasta que haces esto 👀
 
 Comidas muy parecidas, pero con pequeños cambios…
@@ -23,7 +23,7 @@ Comidas muy parecidas, pero con pequeños cambios…
 
 Importante: no estamos diciendo que dejes de comer mango o lechuga. Se trata simplemente de mostrar cómo unos cambios sencillos pueden ayudarte a aumentar tu ingesta de fibra cuando quieras.
 
-Pequeños cambios, gran aporte de fibra 🍏🚀"
+Pequeños cambios, gran aporte de fibra 🍏🚀",Cambios simples para llegar a 25 g de fibra,Educación sobre Nutrición,Comidas altas en fibra,,Comparación,,,Alta,"La nutri a cámara compara 100 g de espinaca, frambuesa, pasta integral y mango con sus pares de menos fibra, y suma un vaso con Azana. Enseña cómo subir la fibra con cambios pequeños."
 17903283903602595,2026-Q4,2026-10-20,Imagen,941,8,949,131.0,7.24,https://www.instagram.com/p/DetscUzPrjB/,"Aproximadamente hasta te tomes tu fibra todos los días 🍏💓🤭
 
 La fibra tiene el súper poder de hacer que nuestra digestión vuelva a funcionar de forma 100% natural 🤩
@@ -33,62 +33,62 @@ La fibra tiene el súper poder de hacer que nuestra digestión vuelva a funciona
 😎 A los 10 días la sensación de pesadez e hinchazón disminuye e ir al baño es más predecible
 ❤️ A los 14 días tu cuerpo empieza a establecer una nueva rutina digestiva
 
-Importante: siempre mantenerte hidratado para un mejor funcionamiento de la fibra en tu cuerpo"
-18131583634685089,2026-Q4,2026-10-23,Imagen,1043,1,1044,131.0,7.97,https://www.instagram.com/p/De1fwDyPI1c/,Quien más está aquí 😎💖
-18228301198328166,2026-Q4,2026-10-27,Reel,149,8,157,131.0,1.2,https://www.instagram.com/reel/DfA6JCZvHUA/,Sabemos que quieres estar para esos días llenos de energía y aventuras y por eso es importarte mantenerte fuerte y cuidar de ti 😎
+Importante: siempre mantenerte hidratado para un mejor funcionamiento de la fibra en tu cuerpo",Hasta cuándo no podré cagar (fibra día a día),Humor,Estreñimiento en situaciones incómodas,,Meme sketch o tendencia,,Educación sobre Nutrición,Media,"Meme de peluche con el texto 'Alguien sabe hasta cuándo (no podré cagar)'; el chiste es sobre la situación del cliente. El texto añade una línea de tiempo de la fibra (7 y 10 días), por eso la alternativa es Educación."
+18131583634685089,2026-Q4,2026-10-23,Imagen,1043,1,1044,131.0,7.97,https://www.instagram.com/p/De1fwDyPI1c/,Quien más está aquí 😎💖,"Gracias al cielo, me importa mi proteína",Humor,Consumo de proteínas,,Meme sketch o tendencia,,,Alta,Meme de perrita con lentes rosados y la frase 'me importa más mi consumo de proteína que los hombres'. Chiste sobre la audiencia y la proteína.
+18228301198328166,2026-Q4,2026-10-27,Reel,149,8,157,131.0,1.2,https://www.instagram.com/reel/DfA6JCZvHUA/,Sabemos que quieres estar para esos días llenos de energía y aventuras y por eso es importarte mantenerte fuerte y cuidar de ti 😎,Mateo: energía y fuerza con Lean Active,Fuera del árbol,Producto,,Persona a cámara,,,Media,"Mateo, cofundador, habla a cámara con el pote de Proteína Lean Active, con imágenes de entrenamiento y un batido. Es un mensaje de venta del producto más que educación."
 18199977835387973,2026-Q4,2026-10-29,Reel,326,25,351,131.0,2.68,https://www.instagram.com/reel/DfFBAoUPGm-/,"Ya llegó la navidad pero también ESTO a Jumbo 🍏🐘
 
 Ahora puedes conseguir nuestra proteína en sus ricos sabores 🤩 encuéntrala en tu sucursal favorita…
 
-Proteína Lean Active te entrega 20 g de proteína por porción, 3 g de fibra y el 100% de vitaminas B 🔥"
+Proteína Lean Active te entrega 20 g de proteína por porción, 3 g de fibra y el 100% de vitaminas B 🔥",Proteína Lean Active llegó a Jumbo (sketch),Fuera del árbol,,"Puntos de venta (Jumbo, farmacias, tiendas)",,Anuncio de punto de venta,Humor,Media,"Reel con sketch de una mujer en el supermercado que pasa por las galletas de navidad hasta encontrar la proteína, con el pote en Jumbo. El objetivo es anunciar el punto de venta; el tono es humorístico."
 17915093406509348,2026-Q4,2026-10-30,Reel,73,10,83,131.0,0.63,https://www.instagram.com/reel/DfHmtJLv99p/,"Cumplimos 8 años!!!!!!!!! 🎉🍏
 
 Estamos felices de cumplir años. Han sido muchos años de crecimiento, nuevos productos, nuevos puntos de venta, nuevas personas y nuevos clientes 🚀
 
 Queremos seguir transformando el desperdicio de alimentos por muchos años más 🍏🤩
 
-Gracias a ti por seguir en este camino ❤️"
+Gracias a ti por seguir en este camino ❤️",Cumplimos 8 años con el equipo,Storytime,Hitos de la marca,,Detrás de escena,,,Alta,Reel con el 8 de aniversario dibujado en polvo y varios integrantes del equipo saludando a través de él. Celebración de un hito de la marca contada por el equipo.
 18112001189268581,2026-Q4,2026-11-04,Imagen,1728,2,1730,131.0,13.21,https://www.instagram.com/p/DfUuKreDYmC/,"Envíaselo a quien siempre opina de tu batido de prote 🤭💅
 
-Nosotras seguimos con nuestros 20g de proteína y cero drama 💖🍏"
+Nosotras seguimos con nuestros 20g de proteína y cero drama 💖🍏",Me importa más mi proteína que tu opinión,Humor,Consumo de proteínas,,Meme sketch o tendencia,,,Alta,Meme de perrita con lentes rosados y la frase 'me importa más mi consumo de proteínas que tu opinión'. Humor sobre quien opina del batido.
 18494308693106585,2026-Q4,2026-11-05,Carrusel,115,5,120,131.0,0.92,https://www.instagram.com/p/DfXVP6KF8Oa/,"Plot twist: la proteína no es solo para el gym 🤯 Es para tu día a día.
 
 Pelo, uñas, defensas, huesos… la necesitas en todos lados 🍏 Por eso nuestra Proteína Lean Active te suma 20g de proteína + 3g de fibra que cuida tu guatita 💖
 
-Y ahora está en 3x2 🎁 Encuéntrala en cascarafoods.cl"
+Y ahora está en 3x2 🎁 Encuéntrala en cascarafoods.cl",La proteína tiene mala prensa (3x2),Fuera del árbol,Producto,,Pieza de producto,,Educación sobre Nutrición,Media,"Carrusel con portada 'La proteína tiene un problema de mala prensa'. El texto explica que la proteína es para el día a día pero termina vendiendo Lean Active y el 3x2, por eso va a Producto."
 18148396081598987,2026-Q4,2026-11-09,Imagen,605,0,605,131.0,4.62,https://www.instagram.com/p/DfidmmYF0fz/,"Mi vida social después de descubrir la fibra 🛁🍏
 
-Etiqueta a la amiga que entiende 🤭💖"
+Etiqueta a la amiga que entiende 🤭💖",Mi vida social tras descubrir la fibra,Humor,Nerd de microbiota,,Meme sketch o tendencia,,,Alta,Meme de chihuahua con gorro de ducha en una tina: 'Solo acepto planes que cuiden mi microbiota intestinal'. Humor de microbiota.
 18109777304573033,2026-Q4,2026-11-12,Carrusel,61,2,63,131.0,0.48,https://www.instagram.com/p/DfpYnaXlwu9/,"Ningún suplemento hace magia ✨ pero sí puede ser el extra que tu base necesita 💖
 
 Si ya te mueves, tomas agua, duermes y comes bien, nuestra Proteína Lean Active te suma 20g de proteína por porción para completar lo que a tus comidas les falta 🍏
 
-Y sigue en 3x2 con envío gratis 🎁 Encuéntrala en cascarafoods.cl"
+Y sigue en 3x2 con envío gratis 🎁 Encuéntrala en cascarafoods.cl",Ningún suplemento hace magia: Lean Active,Fuera del árbol,Producto,,Pieza de producto,,,Media,"Carrusel con portada 'Lo que ningún suplemento hará por ti es…' sobre polvo verde. El texto vende Proteína Lean Active y menciona el 3x2 con envío gratis, pero el foco es el producto."
 18205278241376128,2026-Q4,2026-11-17,Reel,51,7,58,131.0,0.44,https://www.instagram.com/reel/Df1_TGDCskI/,"¿Tomas tu batido de prote y al rato ya tienes hambre otra vez? 👀⏰
 
 No es tu imaginación: la proteína ayuda a sentirte satisfecha, pero si la combinas con fibra, la sensación de saciedad es aún mayor 🍏
 
 Por eso nuestra Proteína Lean Active trae las dos en un solo batido: 20g de proteína por porción + fibra prebiótica de fruta real 💖
 
-Guárdalo para tu próximo batido 💪"
+Guárdalo para tu próximo batido 💪",Proteína más fibra: más saciedad,Educación sobre Nutrición,,Proteína y saciedad,Persona a cámara,,Fuera del árbol,Media,"La nutri habla a cámara sobre cómo la proteína y la fibra juntas aumentan la saciedad, con una toma de la preparación del batido. Explica nutrición pero cierra con Lean Active, por eso alterna con Producto."
 18119724892809244,2026-Q4,2026-11-18,Reel,62,10,72,131.0,0.55,https://www.instagram.com/reel/Df4iceACusw/,"NUEVA FÓRMULA 💜 Nuestro Colágeno Antiox ahora trae el DOBLE de colágeno 🤩
 
 ✨ 10g de colágeno hidrolizado por porción (antes 5g)
 🍓 El mismo sabor rico de siempre
 💪 Con los antioxidantes y vitaminas de la fórmula original
 
-Para cuidar tu pelo, piel y uñas desde adentro 💖 ¿Ya la probaste? Encuéntrala en cascarafoods.cl"
+Para cuidar tu pelo, piel y uñas desde adentro 💖 ¿Ya la probaste? Encuéntrala en cascarafoods.cl",Nueva fórmula Colágeno Antiox doble,Fuera del árbol,Producto,,Pieza de producto,,,Baja,Sin video disponible; por el texto anuncia la nueva fórmula del Colágeno Antiox con 10 g de colágeno por porción. Clasificado solo por el texto.
 18186017896443935,2026-Q4,2026-11-24,Carrusel,1016,50,1066,131.0,8.14,https://www.instagram.com/p/DgH4P6Cly30/,"Novedad: ahora la prote también se compra en el súper 😎🛒
 
 Partimos rescatando fruta y hoy compartimos pasillo con las grandes marcas. Seguimos siendo los mismos, solo que ahora nos encuentras más fácil.
 
-Proteína Lean Active en Jumbo, en Choco-Berries y Frutilla Pop, con precio de lanzamiento 🎁 Si la ves, sácale foto y etiquétanos 📸"
+Proteína Lean Active en Jumbo, en Choco-Berries y Frutilla Pop, con precio de lanzamiento 🎁 Si la ves, sácale foto y etiquétanos 📸",Proteína Lean Active llegó a Jumbo,Fuera del árbol,,"Puntos de venta (Jumbo, farmacias, tiendas)",,Anuncio de punto de venta,Storytime,Media,"Carrusel con los dos cofundadores frente a un Jumbo con el pote en la mano y el texto '¡Llegamos a Jumbo!'. El texto cuenta el origen rescatando fruta, pero el foco es el nuevo punto de venta."
 18098794328255018,2026-Q4,2026-11-25,Carrusel,44,3,47,131.0,0.36,https://www.instagram.com/p/DgKp1Silyb3/,"Sorpresa🎁🎉🎉
-BLACK FRIDAY en Cáscara 🖤🍏 Hasta 45% OFF más regalos y descuentos en toooodos los productos"
+BLACK FRIDAY en Cáscara 🖤🍏 Hasta 45% OFF más regalos y descuentos en toooodos los productos",Black Friday: no deslices,Fuera del árbol,Promoción,,Anuncio de promo,,,Alta,Carrusel morado con 'No deslices' que anuncia el Black Friday con hasta 45% OFF y regalos en todos los productos.
 18002386977013430,2026-Q4,2026-11-27,Reel,35,13,48,131.0,0.37,https://www.instagram.com/reel/DgP0Oh6t28v/,"¡Empezó el Black Friday! 🖤🍏
 Hasta 45% OFF + regalos en toooodos los productos.
-Solo hasta el miércoles 2/12. Link en la bio 💪"
+Solo hasta el miércoles 2/12. Link en la bio 💪",Empezó el Black Friday: hasta 45% OFF,Fuera del árbol,Promoción,,Anuncio de promo,,,Alta,"Reel con los sabores de Lean Active y las gráficas 'Empezó el Black Friday', 'menos de $670 por batido' y 'hasta 45% OFF + envío gratis' hasta el 2/12."
 18118892264130110,2026-Q4,2026-11-30,Reel,22,12,34,131.0,0.26,https://www.instagram.com/reel/DgXd0UeOxqj/,"3x2 en proteínas + shaker gratis 🎁
 3x2 en creatina 💪
 Así de simple es nuestro Black Friday. Quedan 3 días, hasta el miércoles 2/12 🖤🍏
-Link en la bio"
+Link en la bio",Black Friday: 3x2 en proteínas y creatina,Fuera del árbol,Promoción,,Anuncio de promo,,,Alta,"Los cofundadores a cámara muestran el 3x2 en proteínas con shaker gratis y el 3x2 en creatina, con el cierre el 2/12."
