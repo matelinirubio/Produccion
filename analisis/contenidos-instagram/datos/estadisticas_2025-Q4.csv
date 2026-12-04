@@ -1,31 +1,31 @@
-id,trimestre,fecha,tipo,likes,comentarios,interacciones,mediana_trimestre,indice_trimestre,link,texto
-17985018620857215,2025-Q4,2025-10-06,Reel,189,14,203,110,1.85,https://www.instagram.com/reel/DPdzsu-DAQk/,No mires los comentarios
-17964992273823202,2025-Q4,2025-10-08,Carrusel,132,57,189,110,1.72,https://www.instagram.com/p/DPkPrz2DPNd/,¿YA LA PROBASTE? 🤩 Desliza para conocer TODO sobre nuestra proteína reformulada ➡️
+id,trimestre,fecha,tipo,likes,comentarios,interacciones,mediana_trimestre,indice_trimestre,link,texto,titulo,rama,subtema,subtema_propuesto,formato,formato_propuesto,rama_alternativa,confianza,notas
+17985018620857215,2025-Q4,2025-10-06,Reel,189,14,203,110,1.85,https://www.instagram.com/reel/DPdzsu-DAQk/,No mires los comentarios,No le hagas caso al corpóreo,Storytime,,Vida del equipo,Meme sketch o tendencia,,Humor,Media,"El founder con carteles y la mascota del pote en la planta, en tono de sketch con 'No mires el título del video'. El chiste es sobre el equipo y la marca, por eso Storytime."
+17964992273823202,2025-Q4,2025-10-08,Carrusel,132,57,189,110,1.72,https://www.instagram.com/p/DPkPrz2DPNd/,¿YA LA PROBASTE? 🤩 Desliza para conocer TODO sobre nuestra proteína reformulada ➡️,Proteína Lean Active sin sucralosa,Fuera del árbol,Producto,,Pieza de producto,,,Alta,"Portada de carrusel con el pote de Proteína Lean Active y un shaker, con el texto 'Sin sucralosa y otras actualizaciones'. Pieza publicitaria de la reformulación."
 18389961445122169,2025-Q4,2025-10-10,Reel,92,18,110,110,1.0,https://www.instagram.com/reel/DPog0NBDSCM/,"NUEVO SABOR ⭐️ AZANA ICE TEA ⭐️
 
 Tu aliado para una mejor digestión ahora con un rico y refrescante sabor ¡MISMOS BENEFICIOS!
 
 Su forma de uso es la misma que Azana original: dos cucharaditas en un vaso de agua. Ideal para preparaciones frías para este calor ☀️😎
 
-¿Ya lo probaste? 👇🤩"
+¿Ya lo probaste? 👇🤩",Nuevo sabor Azana Ice Tea,Fuera del árbol,Producto,,Pieza de producto,,Educación sobre Nutrición,Alta,"Reel pulido preparando Azana Prebiotic Ice Tea al aire libre, con 'Por tiempo limitado'. Lanzamiento como pieza publicitaria, no contado por el equipo."
 18083343965060119,2025-Q4,2025-10-14,Reel,138,26,164,110,1.49,https://www.instagram.com/reel/DPygCrBDQuq/,"Suplementos naturales y efectivos para vidas reales no perfectas 🍏
 
 En Cáscara le decimos CHAO a las dietas milagro y HOLA a comer mejor, pero en la vida real ❤️
 
 Sin rutinas imposibles de las 5AM, sin 10 pastillas misteriosas y sin promesas que nunca llegan. 
 
-🍏❤️🌎"
+🍏❤️🌎","Chao dietas milagro, hola comer mejor",Fuera del árbol,Producto,,Persona a cámara,,Educación sobre Nutrición,Media,"Una nutri a cámara con cuadros de humor sobre ayunos, dietas y colágeno, que cierra con los productos y la web. El mensaje es de venta de los suplementos; duda con Educación."
 18030992465721115,2025-Q4,2025-10-16,Reel,58,5,63,110,0.57,https://www.instagram.com/reel/DP4CAGKjVzS/,"Y tú de que te ríes? #humor 
 
 El video completo está en nuestro reel anterior 🤭 pero a veces por exigirnos y acudir a dietas estrictas nos irritamos rápido.
 
-Tu cuerpo merece alimentarse bien 🍏❤️"
+Tu cuerpo merece alimentarse bien 🍏❤️",Tu amigo en ayunas se irrita,Humor,,Humor de dietas y ayuno,Meme sketch o tendencia,,,Alta,"Sketch en la oficina: 'POV: tu amigo en ayunas y tú solo querías reírte', con una compañera irritada. Chiste sobre una situación de la audiencia con dietas estrictas."
 17913006267216481,2025-Q4,2025-10-22,Reel,78,5,83,110,0.75,https://www.instagram.com/reel/DQHaT6YjATt/,"Nos confunden y lo tomamos así 🥲❤️
 
-No somos la marca del doctor, pero si nos interesa la digestión de todas las personas y le hacemos bien al planeta 🍏🚀"
+No somos la marca del doctor, pero si nos interesa la digestión de todas las personas y le hacemos bien al planeta 🍏🚀",De la vez que nos confundieron,Storytime,,Vida del equipo,Meme sketch o tendencia,,Humor,Alta,"Storytime con una integrante del equipo contando que las confundieron con la marca del doctor, con un muñeco de doctor. El chiste es sobre la marca."
 18109637674518128,2025-Q4,2025-10-25,Carrusel,53,2,55,110,0.5,https://www.instagram.com/p/DQPAmGLEcB5/,"¿Cómo sería comer vegetales en gravedad cero? 🧑‍🚀🥬
 
-👉 Desliza para conocer más 🚀🍏"
+👉 Desliza para conocer más 🚀🍏",Supergreens podría irse a la luna,Fuera del árbol,Producto,,Pieza de producto,,,Alta,Portada de carrusel con una mano de astronauta sosteniendo el Batido SuperGreens contra el cielo. Gráfica publicitaria del producto con tono creativo.
 18347196109164594,2025-Q4,2025-10-28,Reel,89,7,96,110,0.87,https://www.instagram.com/reel/DQWgIqCEejs/,"¿Mito o verdad? Con nutricionistas 💜🍏
 
 Nuestras Nutris Cáscara nos hablan de aquellos mitos que les parece importante hablar y derribar.
@@ -36,30 +36,30 @@ Con @nutrirc.consultanutricional derribamos el mito sobre si las proteínas con 
 
 Y con @nutri.macaperezc hablamos sobre las dietas detox o dietas líquidas 🥬
 
-¿Qué otro mito te gustaría que derribemos? Comenta abajo 👇"
+¿Qué otro mito te gustaría que derribemos? Comenta abajo 👇",Mito o verdad con las nutris,Educación sobre Nutrición,,Mitos de nutrición,Mito vs realidad,,,Alta,"Tres nutricionistas a cámara derribando mitos: dietas restrictivas, proteínas solo para deportistas y dietas detox."
 17885244948392668,2025-Q4,2025-10-31,Reel,51,11,62,110,0.56,https://www.instagram.com/reel/DQeXnNzEeE4/,"¡YUNO para halloween! 👻 
 
 Un desayuno rico y entretenido también puede tener todos los nutrientes necesarios para ir a pedir ¿Truco o Dulce?
 
-☀️🎃"
+☀️🎃",Yuno Halloween: batido fantasma,Fuera del árbol,Fecha especial,,Receta,,Educación sobre Nutrición,Media,"Receta paso a paso de un batido Yuno Morning Shake decorado con un fantasma de crema para Halloween. Fecha especial, con producto como ingrediente."
 18346725358164632,2025-Q4,2025-11-02,Carrusel,77,0,77,110,0.7,https://www.instagram.com/p/DQjqh1PEWpv/,"Sabías esto: La fibra además de mejorar la digestión y el estreñimiento entrega otros beneficios a tu cuerpo 🍏🚀
 
-👉 Desliza para conocerlos"
+👉 Desliza para conocerlos",Si tu cuerpo hablara pediría fibra,Educación sobre Nutrición,Cómo comer más fibra,,Explicación visual,,,Alta,"Portada de carrusel con una cucharada de fibra y el texto 'Si tu cuerpo hablara, te pediría más fibra'. Explica los beneficios de la fibra más allá del estreñimiento."
 17861704518528227,2025-Q4,2025-11-03,Reel,85,5,90,110,0.82,https://www.instagram.com/reel/DQmTAgtjQW1/,"Hace 7 años creamos una empresa con el propósito de transformar el desperdicio de alimentos en productos geniales que nutren a las personas y cuidan el planeta 🍏🌎
 
 Y seguimos pasándola bien 😎
 
 Celebremos JUNTOS con nuestro Cáscara Days todos nuestros productos tienen 20% OFF en la web 🥳🍏
 
-¡Gracias por ser parte de todos estos años! Cuéntanos en los comentarios que año nos conociste ❤️"
+¡Gracias por ser parte de todos estos años! Cuéntanos en los comentarios que año nos conociste ❤️",Cáscara Days: 7 años con 20% OFF,Fuera del árbol,Promoción,,Anuncio de promo,,Storytime,Media,"Video de aniversario con el origen de la empresa y el cierre '7 años, ¡celebremos juntos!'. El texto pide celebrar con 20% de descuento en la web, por eso Promoción."
 18083657039086253,2025-Q4,2025-11-05,Reel,108,4,112,110,1.02,https://www.instagram.com/reel/DQrlmzAD-LI/,"¡TODO PARTIÓ EN EL BAÑO! 
 
 Nuestra historia no es glamorosa…pero desde el primer día tenemos el objetivo claro: ayudar a que la nutrición de la personas sea más completa y sostenible 🍏🚀
 
 Hemos ganado premios de innovación y sostenibilidad 🏆🍏, llegamos a +2mil puntos de venta 🛒😎, pero lo más importante a sido impactar la vida de +150mil personas en todo Chile ❤️
 
-CELEBREMOS JUNTOS ESTOS 7 AÑOS 🥳"
-17911918494247846,2025-Q4,2025-11-10,Reel,488,12,500,110,4.55,https://www.instagram.com/reel/DQ5VzERjDlG/,Humor de Lunes 🤭
+CELEBREMOS JUNTOS ESTOS 7 AÑOS 🥳",Todo partió en el baño: 7 años,Storytime,Hitos de la marca,,Persona a cámara,,Fuera del árbol,Media,"Los founders cuentan la historia de la marca, premios, +2 mil puntos de venta y +150 mil personas. Hito de los 7 años contado desde adentro."
+17911918494247846,2025-Q4,2025-11-10,Reel,488,12,500,110,4.55,https://www.instagram.com/reel/DQ5VzERjDlG/,Humor de Lunes 🤭,Alex vs Don Julián: humor de lunes,Humor,Consumo de proteínas,,Meme sketch o tendencia,,,Media,"Meme de 'Alex entrena 3 horas y toma suplementos' frente a 'Don Julián', un trabajador cargando un refrigerador. Humor sobre la cultura de suplementos; el calce con el subtema es parcial."
 18007035755819331,2025-Q4,2025-11-12,Reel,138,8,146,110,1.33,https://www.instagram.com/reel/DQ-VkjDj1_a/,"Granola con FIBRA 🤩 es tu nueva obsesión ahora disponible en JUMBO 🍏🐘 
 
 Nuestra granola mejora tu digestión, te entrega:
@@ -68,8 +68,8 @@ Nuestra granola mejora tu digestión, te entrega:
 ✅ Sin azúcares añadidas
 ✅ Sin endulzantes
 
-Disfruta una granola en base a ingredientes naturales y libre de sellos perfecta para acompañar tus desayunos o colación con dos ricos sabores Chocolate Almendra y Caramelo Nuez ☀️"
-17854038606572233,2025-Q4,2025-11-17,Reel,62,4,66,110,0.6,https://www.instagram.com/reel/DRKbmAzDQ8p/,Se tenía que decir y se dijo 🤭
+Disfruta una granola en base a ingredientes naturales y libre de sellos perfecta para acompañar tus desayunos o colación con dos ricos sabores Chocolate Almendra y Caramelo Nuez ☀️",Granola con fibra ya en Jumbo,Fuera del árbol,,"Puntos de venta (Jumbo, farmacias, tiendas)",,Anuncio de punto de venta,,Baja,"Sin imagen (descarga fallida). Por el texto, anuncia la granola con fibra y probióticos ahora disponible en Jumbo."
+17854038606572233,2025-Q4,2025-11-17,Reel,62,4,66,110,0.6,https://www.instagram.com/reel/DRKbmAzDQ8p/,Se tenía que decir y se dijo 🤭,Se tenía que decir y se dijo,Humor,,Humor de contingencia chilena,Meme sketch o tendencia,,,Baja,Sin imagen (descarga fallida) y con texto mínimo. Se asume humor de contingencia por el tono; clasificación poco segura.
 18081522968115878,2025-Q4,2025-11-21,Reel,146,48,194,110,1.76,https://www.instagram.com/reel/DRVJEfRDyWP/,"CONCURSO CERRADO ⭐️Ganadora @dani_crxzadita ⭐️NUEVO SABOR DE PROTEÍNA ¡Encuéntrala y gana! 🕵🏻‍♀️ 🍓
 
 Mira con atención el vídeo 👀 y descubre dónde se esconde el nuevo sabor de Proteína Lean Active: Frutilla Pop 🍓 
@@ -87,12 +87,12 @@ Solo contarán las respuestas enviadas por el formulario. Así mantenemos el mis
 
 La persona ganadora se anunciará el martes 26 de noviembre en nuestras stories.
 
-¡Mucha suerte, detectives! 🍓🕵️‍♂️"
-18048283808450363,2025-Q4,2025-12-02,Reel,468,26,494,110,4.49,https://www.instagram.com/reel/DRxDQhKjYYW/,Spoiler alert: la verdad es que Vecna se deshinchó 🤭
-18030472010757360,2025-Q4,2025-12-05,Reel,143,5,148,110,1.35,https://www.instagram.com/reel/DR40wHVEUDH/,Comunicado Oficial sobre Informe de Proteínas de la ODECU
+¡Mucha suerte, detectives! 🍓🕵️‍♂️",Concurso: encuentra la proteína Frutilla Pop,Fuera del árbol,Concurso,,,Concurso o sorteo,,Alta,Video recorriendo oficina y planta con 'Encuentra la proteína'. Concurso cerrado con pack Rendimiento para la ganadora.
+18048283808450363,2025-Q4,2025-12-02,Reel,468,26,494,110,4.49,https://www.instagram.com/reel/DRxDQhKjYYW/,Spoiler alert: la verdad es que Vecna se deshinchó 🤭,Vecna después de usar Azana,Humor,Mal humor por hinchazón,,Meme sketch o tendencia,,,Alta,Escena de Vecna de Stranger Things con el texto 'Vecna después de usar Azana'. El chiste es que se deshinchó.
+18030472010757360,2025-Q4,2025-12-05,Reel,143,5,148,110,1.35,https://www.instagram.com/reel/DR40wHVEUDH/,Comunicado Oficial sobre Informe de Proteínas de la ODECU,Comunicado oficial sobre informe ODECU,Fuera del árbol,,Comunicados institucionales,Persona a cámara,,Storytime,Media,El founder a cámara responde al informe de proteínas de la ODECU y muestra la tabla del informe. Comunicado institucional que no calza en ningún subtema.
 17894475900365351,2025-Q4,2025-12-11,Reel,40,3,43,110,0.39,https://www.instagram.com/reel/DSHupKJEVGx/,"Deseos reales de navidad 🤭🎄 Y uno de los más pedidos siempre 🍏
 
-#humordejueves"
+#humordejueves",Deseos reales de navidad,Humor,Estreñimiento en situaciones incómodas,,Meme sketch o tendencia,,Fuera del árbol,Media,Integrante del equipo vestida de viejito pascuero con carteles 'Hoy te deseo que hagas caca'. Navidad como excusa; el chiste es sobre ir al baño.
 17843894328638013,2025-Q4,2025-12-16,Reel,130,165,295,110,2.68,https://www.instagram.com/reel/DSVkZUrj-rZ/,"CONCURSO CERRADO Etiqueta a un/a NICO que conozcas y gana 🎁🎅🤶 
 
 ¿Sabías que el nombre del viejito pascuero es Nicolás? 
@@ -109,11 +109,11 @@ La persona ganadora se anunciará el martes 26 de noviembre en nuestras stories.
 
 Todo eso para ti y tu amig@ NICO, así que corre a etiquetarlo y GANA un arbolito cáscara 🎄🍏
 
-Daremos el ganador el lunes 22 de diciembre 🎉 participan todos los/las Nico 🤩"
-18092812246737189,2025-Q4,2025-12-17,Reel,62,2,64,110,0.58,https://www.instagram.com/reel/DSYlw9kD8Ju/,La fibra haciendo su trabajo… 😌🍏
+Daremos el ganador el lunes 22 de diciembre 🎉 participan todos los/las Nico 🤩",Concurso: busca a Nicolás,Fuera del árbol,Concurso,,,Concurso o sorteo,,Alta,Árbol de Navidad con cartel 'Se busca Nicolás' y recompensa de $100.000 en productos. Concurso cerrado donde se etiqueta a un Nico.
+18092812246737189,2025-Q4,2025-12-17,Reel,62,2,64,110,0.58,https://www.instagram.com/reel/DSYlw9kD8Ju/,La fibra haciendo su trabajo… 😌🍏,La fibra haciendo su trabajo,Humor,Estreñimiento en situaciones incómodas,,Meme sketch o tendencia,,,Media,"POV 'estás en el baño y Azana te hace efecto', con una integrante del equipo y escenas de discoteca. Humor sobre el efecto de la fibra."
 18066281228531572,2025-Q4,2025-12-24,Imagen,24,0,24,110,0.22,https://www.instagram.com/p/DSpfrG9jVg7/,"El viejito pascuero hizo una primera parada en Cáscara y aunque tuvo algunos problemas de hinchazón para entrar, le dimos un Azana para que en todas las casas que le toca visitar pueda pasar sin problema 🤭
 
-¡Que tengas una navidad increíble y que el viejito pascuero te traiga todo lo que desees! 🎄🎁"
+¡Que tengas una navidad increíble y que el viejito pascuero te traiga todo lo que desees! 🎄🎁",Viejito pascuero y Azana en la chimenea,Humor,Mal humor por hinchazón,,Meme sketch o tendencia,,Fuera del árbol,Media,"Imagen tipo tuit con las botas del viejito pascuero asomando de una chimenea: 'Si en la chimenea debes entrar, Azana hay que tomar'. Chiste de hinchazón con tema navideño."
 18104206687669274,2025-Q4,2025-12-31,Imagen,2786,41,2827,110,25.7,https://www.instagram.com/p/DS7UAJajgB6/,"Vamos por un 2026 mejor 🤭✨
 
-#humor #añonuevo2026"
+#humor #añonuevo2026",Perrito: que no falte ir al baño en 2026,Humor,Estreñimiento en situaciones incómodas,,Meme sketch o tendencia,,,Alta,Meme de un perrito sonriendo con el texto 'Hablo: la cago / Voy al baño: no cago'. Humor de año nuevo sobre ir al baño.
