@@ -20,3 +20,4 @@ La API de Meta solo entrega likes y comentarios de los posts orgánicos; alcance
 - Quitar "Subtema nuevo" / "Formato nuevo" en los posts con "Gases y digestión", "Persona a cámara" o "Entrevista en la calle": esos criterios ya están aprobados.
 - Post 18109322752501825 (1 año SuperGreens, 2025-Q2): el campo Texto tiene un "¿Ya conoces?" que no está en el original.
 - Normalizar el formato de los concursos: 2023-Q4 usó "Pieza de producto" y 2025-Q2 "Anuncio de promo". Unificar en el resumen.
+- 2024-Q2 'Descuentos en Cáscara Cyber': rama alternativa igual a la rama, quitarla en Notion.

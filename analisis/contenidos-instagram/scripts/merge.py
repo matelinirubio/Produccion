@@ -50,6 +50,8 @@ def validar(c):
         e.append("falta formato o formato_propuesto")
     if c.get("rama_alternativa") and c["rama_alternativa"] not in SUBTEMAS:
         e.append(f"rama_alternativa inválida: {c['rama_alternativa']!r}")
+    if c.get("rama_alternativa") and c["rama_alternativa"] == c.get("rama"):
+        e.append("rama_alternativa no puede ser igual a la rama (déjala vacía)")
     if c.get("confianza") not in CONFIANZA:
         e.append(f"confianza inválida: {c.get('confianza')!r}")
     if not c.get("titulo"):
