@@ -1,8 +1,8 @@
-id,trimestre,fecha,tipo,likes,comentarios,interacciones,mediana_trimestre,indice_trimestre,link,texto
+id,trimestre,fecha,tipo,likes,comentarios,interacciones,mediana_trimestre,indice_trimestre,link,texto,titulo,rama,subtema,subtema_propuesto,formato,formato_propuesto,rama_alternativa,confianza,notas
 18105371423006688,2026-Q3,2026-07-01,Imagen,82,0,82,215,0.38,https://www.instagram.com/p/DaP_cCYx9qZ/,"Así de simple, sin drama, sin efecto laxante y con mucho estilo 💓💓
 
-Aprovecha nuestros Cáscara Days con hasta un 30%off en productos que regulan tu digestión y cuidan tu microbiota 💖🍏"
-18354777205245309,2026-Q3,2026-07-09,Carrusel,55,0,55,215,0.26,https://www.instagram.com/p/DalxfpylLzo/,Las frutas son INCREÍBLES 🍏🍋🍇🫐🍐🍑🥝🍉
+Aprovecha nuestros Cáscara Days con hasta un 30%off en productos que regulan tu digestión y cuidan tu microbiota 💖🍏",Cáscara Days: conejo en el baño,Fuera del árbol,Promoción,,Anuncio de promo,,Humor,Media,"Meme del conejo de juguete que celebra que 'funciona' en el baño, con el aviso de Cáscara Days y hasta 30% off. Se clasifica como promoción porque el mensaje final es el descuento."
+18354777205245309,2026-Q3,2026-07-09,Carrusel,55,0,55,215,0.26,https://www.instagram.com/p/DalxfpylLzo/,Las frutas son INCREÍBLES 🍏🍋🍇🫐🍐🍑🥝🍉,¿La fruta tiene azúcar?,Educación sobre Nutrición,,Mitos de nutrición,Mito vs realidad,,,Media,Portada con frutilla y el texto 'La fruta tiene AZÚCAR!!!?'. Parece desmentir el miedo al azúcar de la fruta; solo se ve la primera lámina.
 18107295056513744,2026-Q3,2026-07-10,Carrusel,225,43,268,215,1.25,https://www.instagram.com/p/DanKsV1keyb/,"Irte de Eurotrip 🛫, que llegue tu carta de howarts 🧙‍♂️ o jubilarte mañana💰 suena demasiado bien. Pero cuando tu digestión falla, disfrutar de cualquiera de esas cosas se convierte en una tarea muy complicada ⚠️
 
 👉🏼 Porque nadie sueña con tener 𝗨𝗡𝗔 𝗗𝗜𝗚𝗘𝗦𝗧𝗜𝗢𝗡 𝗣𝗘𝗥𝗙𝗘𝗖𝗧𝗔... hasta que deja de tenerla🚨
@@ -14,15 +14,15 @@ Tener una buena salud digestiva no significa simplemente “ir bien al baño”S
 
 Porque cuando tu sistema digestivo funciona bien, casi ni te acuerdas de él... Y esa, precisamente, es una de las mejores señales de que está haciendo su trabajo✅
 
-➡️ ¿Y tú? ¿Qué opción eliges de slide? Te leemos en los comentarios 👀💚"
+➡️ ¿Y tú? ¿Qué opción eliges de slide? Te leemos en los comentarios 👀💚",Solo puedes elegir 1 para tus 30,Humor,,Humor de edad y cuerpo,Meme sketch o tendencia,,,Media,"Carrusel tipo 'elige una opción' con memes (crush, Bad Bunny, casa que se limpia sola) donde la opción B es tener buena salud digestiva. Chiste sobre la audiencia en sus 30."
 18023917529676279,2026-Q3,2026-07-14,Reel,81,16,97,215,0.45,https://www.instagram.com/reel/Dayqk6Mv5j-/,"A QUÉ HORA ES MEJOR TOMAR FIBRA?? La respuesta parece fácil pero tiene razones importantes detrás 👀🍏
 
-Si la fibra te hincha es porque quizá le hace falta agua para trabajar mejor, así que no te olvides de siempre hidratarte para que la fibra haga lo suyo!! 💦🍏☺️"
+Si la fibra te hincha es porque quizá le hace falta agua para trabajar mejor, así que no te olvides de siempre hidratarte para que la fibra haga lo suyo!! 💦🍏☺️",¿A qué hora tomar fibra?,Educación sobre Nutrición,Cómo comer más fibra,,Persona a cámara,,,Alta,La nutri habla a cámara con vaso de agua y cápsulas explicando cuándo tomar fibra y por qué necesita agua.
 18096804053264756,2026-Q3,2026-07-15,Imagen,1597,8,1605,215,7.47,https://www.instagram.com/p/DazsSAgvnrN/,"PORFAAAA 💅 
 
 Te pasa que despiertas te sientes ligera, deshinchada, de buen humor… y al poco rato hinchazón!!! 🫠
 
-Que no te pase, si sumas fibra a tu día y tomas agüita dile adiós a la hinchazón 🍏💖"
+Que no te pase, si sumas fibra a tu día y tomas agüita dile adiós a la hinchazón 🍏💖","Amanecí de buenas, espero no hincharme",Humor,Mal humor por hinchazón,,Meme sketch o tendencia,,,Alta,Meme de un poodle de peluche con lentes y el texto 'espero no hincharme'. El chiste es la hinchazón repentina de la audiencia.
 18052191113547460,2026-Q3,2026-07-18,Carrusel,231,3,234,215,1.09,https://www.instagram.com/p/Da79KQ3EUmy/,"La digestión de los signos 🔮✨
 
 La escala de Bristol nos permite saber que necesita nuestro cuerpo para mejorar su digestión.
@@ -32,25 +32,25 @@ La escala de Bristol nos permite saber que necesita nuestro cuerpo para mejorar 
 🍏 del 5 al 7 mayor consumo de fibra
 
 Es importante mirar tu 💩💖
-Deja aquí en los comentarios si le atinamos a tu signo 🤭"
+Deja aquí en los comentarios si le atinamos a tu signo 🤭",Escala de Bristol según tu signo,Educación sobre Nutrición,,Escala de Bristol,Explicación visual,,Humor,Media,Portada con nube en forma de caca y signos zodiacales. El texto explica la escala de Bristol (agua o fibra según el tipo) con tono humorístico.
 18128279806730569,2026-Q3,2026-07-21,Carrusel,57,1,58,215,0.27,https://www.instagram.com/p/DbDlBhHEcok/,"PARTE || Los MEJORES signos 🤭 y también porque el signo de Cáscara es LIBRA obvio nuestra digestión siempre en equilibrio 💖💩
 
-¿Le atinamos a tu signo?"
+¿Le atinamos a tu signo?","Bristol según tu signo, parte II",Humor,,Humor de digestión general,Meme sketch o tendencia,,Educación sobre Nutrición,Media,Segunda parte de la serie de signos con la nube-caca; el texto es chiste sobre el signo de Cáscara y la digestión. Casi sin contenido educativo.
 18172797898429603,2026-Q3,2026-07-22,Imagen,29668,147,29815,215,138.67,https://www.instagram.com/p/DbHSSMQv2Ku/,"Y sí 💅 pero a veces así pasa…
 
-Aunque si te sientes identificada, nosotros somos el lugar donde cuidamos de tu digestión y te ayudamos a desbloquear tu bienestar digestivo 💖💩"
+Aunque si te sientes identificada, nosotros somos el lugar donde cuidamos de tu digestión y te ayudamos a desbloquear tu bienestar digestivo 💖💩","A veces princesa, a veces no cago",Humor,Estreñimiento en situaciones incómodas,,Meme sketch o tendencia,,,Alta,Meme de un cordero con flores y el texto 'a veces no cago en 3 días'. Chiste sobre estreñimiento.
 17884724862655991,2026-Q3,2026-07-23,Reel,211,4,215,215,1.0,https://www.instagram.com/reel/DbJ1GflP3G0/,"Cuida tu microbiota ⚠️ estos ingredientes en grandes cantidades dañan tu microbiota.
 
-Te recomendamos revisar la etiqueta para identificar si tiene polioles y evita su consumo excesivo para cuidar tu sistema digestivo 💖🍏"
-18339038779265950,2026-Q3,2026-07-29,Reel,254,6,260,215,1.21,https://www.instagram.com/reel/DbYHmU6P01A/,Ya te cachamos 🤭 pero aquí tu digestión es lo más importante 💩 <— 🍏💖 te proponemos fibra prebiótica que hace que todo se mueva
+Te recomendamos revisar la etiqueta para identificar si tiene polioles y evita su consumo excesivo para cuidar tu sistema digestivo 💖🍏",Polioles que dañan tu microbiota,Educación sobre Nutrición,,Lectura de etiquetas e ingredientes,Persona a cámara,,,Media,Reel de la nutri en el supermercado mostrando productos y explicando con pizarra los polioles. El subtema es leer etiquetas para cuidar la microbiota.
+18339038779265950,2026-Q3,2026-07-29,Reel,254,6,260,215,1.21,https://www.instagram.com/reel/DbYHmU6P01A/,Ya te cachamos 🤭 pero aquí tu digestión es lo más importante 💩 <— 🍏💖 te proponemos fibra prebiótica que hace que todo se mueva,El algoritmo sabe que no vas al baño,Fuera del árbol,Producto,,Pieza de producto,,Humor,Media,"Reel con un batido de fibra prebiótica sobre frutas y texto humorístico del algoritmo. Termina ofreciendo la fibra, así que es pieza de venta con humor."
 17940332058278860,2026-Q3,2026-07-30,Reel,111,16,127,215,0.59,https://www.instagram.com/reel/Dbatzd2vyJb/,"¿Estás tomando una proteína que hincha?
 
 Muchas personas dejan de tomar proteína porque se sienten que les cae pesado, las hincha o simplemente no disfrutan tomarla 🫠
 
-Cambia tu experiencia a una que en verdad disfrutes porque tomar proteína ES IMPORTANTE y es mejor cuando se convierte en un hábito que es fácil de mantener 💖"
+Cambia tu experiencia a una que en verdad disfrutes porque tomar proteína ES IMPORTANTE y es mejor cuando se convierte en un hábito que es fácil de mantener 💖",¿Proteína que hincha?,Fuera del árbol,Producto,,Pieza de producto,,Educación sobre Nutrición,Baja,"Sin video. Por el texto, ofrece una proteína que no hincha como alternativa; se clasificó como venta del producto solo por el texto."
 18106001327517911,2026-Q3,2026-08-05,Reel,340,1,341,215,1.59,https://www.instagram.com/reel/DbqIjZphj7g/,"Y al tercer día se logró 🤭
 
--> fue la fibra que desbloqueó tu bienestar digestivo 💖🍏"
+-> fue la fibra que desbloqueó tu bienestar digestivo 💖🍏",Yo después de 3 días sin cagar,Humor,Estreñimiento en situaciones incómodas,,Meme sketch o tendencia,,,Alta,Reel con Teletubby bailando y el texto 'yo cuando salgo del baño después de 3 días sin cagar'. Chiste de estreñimiento.
 18410659288155500,2026-Q3,2026-08-06,Reel,87,1,88,215,0.41,https://www.instagram.com/reel/Dbt_7hVvRPQ/,"Lee la descripción ⬇️
 
 ¿Cuándo es mejor tomar creatina?
@@ -60,41 +60,41 @@ Cambia tu experiencia a una que en verdad disfrutes porque tomar proteína ES IM
 💡 Mantener una buena hidratación es recomendable para el rendimiento deportivo y el bienestar genera
 
 ¿La creatina hace subir de peso?
-💡 La creatina no quema grasa ni hace bajar de peso por sí sola, su principal beneficio es mejorar el rendimiento deportivo y ayudar a mantener la masa muscular, lo que puede favorecer una mejor composición corporal cuando se acompaña de una alimentación adecuada y ejercicio 💪🏻"
+💡 La creatina no quema grasa ni hace bajar de peso por sí sola, su principal beneficio es mejorar el rendimiento deportivo y ayudar a mantener la masa muscular, lo que puede favorecer una mejor composición corporal cuando se acompaña de una alimentación adecuada y ejercicio 💪🏻",¿Cuándo tomar creatina?,Educación sobre Nutrición,,Proteína y creatina,Mito vs realidad,,,Media,"Reel con pizarra y preguntas sobre creatina (horario, hidratación, peso) que se responden mientras se mezcla un vaso. Aclara dudas y mitos."
 18103723559234455,2026-Q3,2026-08-11,Carrusel,68,0,68,215,0.32,https://www.instagram.com/p/Db6upWAFJj8/,"¿Qué hace la fibra en 14 días? 🤩
 
 Vuelve a ser tu misma sin la incomodidad de la hinchazón, el estreñimiento y la mala digestión que nos hace sentirnos con poco energía y con menos ánimo. 
 
-Desbloquea tu bienestar digestivo con el poder de la fibra 💖🍏 Sin magia, alimento real para tu microbiota 🌟"
+Desbloquea tu bienestar digestivo con el poder de la fibra 💖🍏 Sin magia, alimento real para tu microbiota 🌟",¿Qué hace la fibra en 14 días?,Fuera del árbol,Producto,,Pieza de producto,,Educación sobre Nutrición,Media,Carrusel con globo desinflado y 'De hinchada a ser tu misma'. El texto vende los beneficios de la fibra de Cáscara en 14 días.
 17949274398247260,2026-Q3,2026-08-13,Reel,130,1,131,215,0.61,https://www.instagram.com/reel/Db_12U-v8_E/,"Comparte y guarda tu digestión podría necesitarlo en algún momento 🍏☺️
 
-Son al menos 25g de fibra la porción diaria recomendada (al final te damos un tip para lograrlo) 💖"
+Son al menos 25g de fibra la porción diaria recomendada (al final te damos un tip para lograrlo) 💖",34 alimentos que ayudan tu digestión,Educación sobre Nutrición,Comidas altas en fibra,,Tips o lista,,,Alta,La nutri completa una lista de 34 alimentos altos en fibra y al final toma Azana. Lo que se lleva quien lo ve es la lista.
 18210229438357117,2026-Q3,2026-08-14,Imagen,6700,15,6715,215,31.23,https://www.instagram.com/p/DcBT8KDx2Fu/,"ESO JAMÁS!!!
 
-y la digestión tampoco en esta cuenta 💖🤩"
-17949620985034872,2026-Q3,2026-08-18,Reel,94,2,96,215,0.45,https://www.instagram.com/reel/DcMvE1XBAJO/,"SUEÑO Y MÚSCULO 🛌🏋️‍♀️ Dos pilares fundamentales que van a permitirte llegar a una vejez íntegra, te lo contamos en este video 👀🩷"
+y la digestión tampoco en esta cuenta 💖🤩","Me podrá fallar la digestión, pero no",Humor,,Humor de digestión general,Meme sketch o tendencia,,,Media,"Meme de un perro esponjoso con la frase sobre que falla la digestión pero no el presentimiento. Humor general de la cuenta, sin situación concreta de hinchazón."
+17949620985034872,2026-Q3,2026-08-18,Reel,94,2,96,215,0.45,https://www.instagram.com/reel/DcMvE1XBAJO/,"SUEÑO Y MÚSCULO 🛌🏋️‍♀️ Dos pilares fundamentales que van a permitirte llegar a una vejez íntegra, te lo contamos en este video 👀🩷",Sueño y músculo para la vejez,Educación sobre Nutrición,,Proteína y creatina,Persona a cámara,,,Baja,"Sin video. Por el texto, explica sueño y músculo para llegar bien a la vejez; formato supuesto por 'te lo contamos en este video'."
 18170935417452345,2026-Q3,2026-08-20,Carrusel,164,6,170,215,0.79,https://www.instagram.com/p/DcQy56wkcP7/,"Poder tener la energía para hacer ese emprendimiento que quieres 🤩 llegar a los 60 haciendo lo que te gusta 🤍 disfrutar con tus hijos más horas de juego 💖 y seguir disfrutando después del trabajo 🥂 son momentos que solo una buena nutrición nos permite.
 
-Porque con un cuerpo que recibe los nutrientes necesarios para funcionar, la vida se disfruta mucho más ✨"
+Porque con un cuerpo que recibe los nutrientes necesarios para funcionar, la vida se disfruta mucho más ✨",No son solo 20 g de proteína,Fuera del árbol,Producto,,Comparación,,Storytime,Media,Carrusel que parte con un batido y los founders riendo: 'es poder sacar adelante ese emprendimiento'. Es mensaje de venta de la proteína con tono emocional.
 18611153335010301,2026-Q3,2026-08-21,Reel,446,150,596,215,2.77,https://www.instagram.com/reel/DcTZsS8x1S7/,"Entre humo, pruebas y errores LA TENEMOS 😎
 
 ⭐️ NUEVA PROTEÍNA SIN SABOR ⭐️
 
 Prepárala como tú quieras, funciona para todo y obtienes 20g de proteína 🤩 
 
-¿Estás lista para probarla?"
+¿Estás lista para probarla?",Nueva proteína sin sabor: el desarrollo,Storytime,Lanzamientos,,Detrás de escena,,Fuera del árbol,Alta,"Reel del equipo probando recetas, con humo en el horno, chat interno y la nueva proteína sin sabor. Lanzamiento contado desde adentro."
 18153144814443066,2026-Q3,2026-08-25,Reel,260,17,277,215,1.29,https://www.instagram.com/reel/Dcdo9DfR9dQ/,"A veces se hace lo que sea 😎
 
 ¿Ya te enteraste? Lanzamos una nueva proteína sin sabor que puedes preparar con lo que tú quieras 
 
-Spoiler: se viene concurso 🔥"
+Spoiler: se viene concurso 🔥",Lanzamos proteína sin sabor y concurso,Storytime,Lanzamientos,,Detrás de escena,,Fuera del árbol,Baja,"Sin video. El texto anuncia el lanzamiento de la proteína sin sabor y un concurso próximo; tono de equipo, clasificado solo por el texto."
 18105347612591132,2026-Q3,2026-08-26,Reel,136,13,149,215,0.69,https://www.instagram.com/reel/DchY1VbBNrQ/,"Sí, EXISTE!! Un alimento que ayuda a que tengas menos hambre y mayor saciedad 🤩🔝
 
-Aquí te lo contamos pero es muy importante que empieces a integrarlo en tu dieta ⭐️"
-18103353749186960,2026-Q3,2026-09-01,Reel,149,19,168,215,0.78,https://www.instagram.com/reel/Dcw530NvOf9/,"🥞 Banana pancakes, 🍳 tostada con huevo, 🥣 bowl con yogurt y fruta 🍞 pancito con queso son desayunos con un aporte de proteína a los que puedes sumarle 20g más haciendo esto para una nutrición más completa!! ➡️😎"
+Aquí te lo contamos pero es muy importante que empieces a integrarlo en tu dieta ⭐️",Alimento que da saciedad: la proteína,Educación sobre Nutrición,,Proteína y creatina,Persona a cámara,,,Media,"La nutri con un shaker explica que la proteína da saciedad y evita antojos (pasta, poca proteína). Muestra el producto solo de apoyo."
+18103353749186960,2026-Q3,2026-09-01,Reel,149,19,168,215,0.78,https://www.instagram.com/reel/Dcw530NvOf9/,"🥞 Banana pancakes, 🍳 tostada con huevo, 🥣 bowl con yogurt y fruta 🍞 pancito con queso son desayunos con un aporte de proteína a los que puedes sumarle 20g más haciendo esto para una nutrición más completa!! ➡️😎",Suma 20 g de proteína al desayuno,Educación sobre Nutrición,,Proteína y creatina,Persona a cámara,,Fuera del árbol,Media,La nutri compara desayunos con 15 g de proteína y muestra cómo llegar a 20 g agregando el batido. El producto aparece como solución.
 18134688637722662,2026-Q3,2026-09-04,Imagen,218,3,221,215,1.03,https://www.instagram.com/p/Dc3ZWpsPx0F/,"¿Quién más ya no está para eso? 😎
 
-#humordeviernes"
+#humordeviernes",Gato: forzar a comer proteína,Humor,Consumo de proteínas,,Meme sketch o tendencia,,,Alta,Meme de un gato tomando de un shaker de Cáscara con la frase de forzar a comer proteína. Chiste sobre el consumo de proteína.
 17956229979208156,2026-Q3,2026-09-08,Carrusel,131,19,150,215,0.7,https://www.instagram.com/p/DdBnyFhFME_/,"El hábito más simple con posibilidades infinitas 
 🥯🧁🍩🍪🥧🥞 <- prepárala como tú quieras!!!!
 
@@ -102,39 +102,39 @@ Aquí te lo contamos pero es muy importante que empieces a integrarlo en tu diet
 ✅ Más 3g de fibra
 ✅ 100% de vitaminas b2, b6 y b12
 
-SIN SABOR POR LO QUE QUEDA BIEN CON TODO 😎"
+SIN SABOR POR LO QUE QUEDA BIEN CON TODO 😎",El hábito más simple: proteína sin sabor,Fuera del árbol,Producto,,Pieza de producto,,,Alta,"Gráfica del pote de Proteína Lean Active sin sabor con brownies; beneficios de 20 g de proteína, fibra y vitaminas."
 18002368430794017,2026-Q3,2026-09-09,Carrusel,2382,17,2399,215,11.16,https://www.instagram.com/p/DdEkcmVlDZB/,"Este 18🇨🇱 mientras más variedad es más rico y mejor para tu digestión 🎊🍏
 
-Disfruta las fiestas, aquí cuidamos la digestión de todo Chile! 🇨🇱❤️"
+Disfruta las fiestas, aquí cuidamos la digestión de todo Chile! 🇨🇱❤️",Tu 18 antes y ahora,Fuera del árbol,Fecha especial,,Comparación,,Educación sobre Nutrición,Media,"Comparación de platos del 18 de septiembre (asado, choripán) con versiones más amigables para la digestión. Es Fiestas Patrias con consejo leve."
 17939647122098696,2026-Q3,2026-09-15,Reel,212,0,212,215,0.99,https://www.instagram.com/reel/DdTm73qP6KB/,"🤭 ya casiii 
 
 Lo tomamos con humor porque no hay de que preocuparse, aquí cuidamos la digestión de todo Chile 🎊
 
 Tu solo disfruta este 18🇨🇱
 
-Tiki tiki ti"
+Tiki tiki ti",Rituales para ir al baño post 18,Humor,,Humor de contingencia chilena,Meme sketch o tendencia,,Fuera del árbol,Media,Reel con Tinky Winky y el texto 'haciendo cualquier ritual para ir al baño después del 18'. Humor de estreñimiento ligado a Fiestas Patrias.
 17999681918828110,2026-Q3,2026-09-17,Reel,47,3,50,215,0.23,https://www.instagram.com/reel/DdZM0B8PWjI/,"En la fonda Cáscara las personas no se hinchan este 18🇨🇱!!? 🤭
 
 Manita arriba si el choripan es delicioso pero hincha un poco 🙋🏻‍♀️
 
-Aunque nos pasa tenemos nuestro aliado 🍏❤️"
+Aunque nos pasa tenemos nuestro aliado 🍏❤️",Fonda Cáscara: ¿te hincha el choripán?,Fuera del árbol,Fecha especial,,Entrevista en la calle,,Humor,Media,Reel con el equipo en una fonda interna de Fiestas Patrias preguntando a gente sobre choripán e hinchazón. Es una fecha especial con humor.
 18086266580497949,2026-Q3,2026-09-21,Imagen,1445,12,1457,215,6.78,https://www.instagram.com/p/DdjRgRJpq0u/,"Feliz lunes post 18 🇨🇱❤️
 
 Te queremos mucho y si no has podido ir al baño aquí le regresamos el ritmo a tu digestión 🍏
 
-Envíaselo a todos con quienes disfrutaste estas fiestas 🎊"
+Envíaselo a todos con quienes disfrutaste estas fiestas 🎊",Feliz lunes post 18,Humor,,Humor de contingencia chilena,Meme sketch o tendencia,,Fuera del árbol,Media,Meme de un perro con gorra deseando que vayas a cagar tras las fiestas. Humor sobre el estreñimiento después del 18.
 18632474797011658,2026-Q3,2026-09-22,Carrusel,1296,7294,8590,215,39.95,https://www.instagram.com/p/DdmtmB8lB5a/,"-CONCURSO CERRADO-¡¡GANA TODAS LAS PROTES!! (Incluyendo nuestra edición limitada sorpresa 🤩)
 
 Solo debes etiquetar a la persona con la que compartirías este premio. Y listo ya estás participando!!! 🔥
 
 Mientras más personas etiquetes, más oportunidades de ganar 🏆😎
 
-Diremos la persona ganadora el miércoles 30 de septiembre a las 12:00pm en nuestras historias 🍏🌟"
+Diremos la persona ganadora el miércoles 30 de septiembre a las 12:00pm en nuestras historias 🍏🌟",Concurso: gana todas las protes,Fuera del árbol,Concurso,,Anuncio de promo,,,Alta,Portada de carrusel que dice 'CONCURSO' con una caja de Cáscara y 'desliza para sumar premios'. Sorteo por etiquetar.
 18406526731092689,2026-Q3,2026-09-24,Carrusel,552,4,556,215,2.59,https://www.instagram.com/p/DdqxdaQFK3J/,"Los hábitos de hoy se convierten en momentos de mañana 🤩
 
 A veces pensamos que lo que construimos cuando hacemos ejercicio o tomamos proteína es algo físico, pero lo que en realidad estamos haciendo es construir una vida que podemos disfrutar con quienes más nos importan y crear momentos inolvidables 🌟
 
-#habitos #proteina"
+#habitos #proteina","Hábitos de hoy, momentos de mañana",Fuera del árbol,,Propósito y hábitos de bienestar,Comparación,,,Media,"Carrusel con comparación entre levantar una pelota y cargar a un niño al hombro. Mensaje de marca sobre hábitos, sin producto ni nutrición concreta."
 18157107280507084,2026-Q3,2026-09-25,Reel,210,14,224,215,1.04,https://www.instagram.com/reel/DdtvoOIv9U4/,"Los viernes se hicieron para comer helado o no?🍦 
 
 Ahora tu helado en @yogenfruzchile puede tener un scoop de otro nivel 🤩🔥
@@ -145,14 +145,14 @@ Desde ahora ¡YA ESTÁ DISPONIBLE en tu sucursal favorita! 🍏🩷🏃🏻‍�
 
 Es solo por tiempo limitado así que no te pierdas la oportunidad de probar esta colaboración 😎 (nosotros ya los probamos y quedan riquísimos)
 
-Si los pruebas no dudes en etiquetarnos 🤭"
+Si los pruebas no dudes en etiquetarnos 🤭",Cáscara llega a Yogen Früz,Fuera del árbol,,"Puntos de venta (Jumbo, farmacias, tiendas)",,Anuncio de punto de venta,,Alta,"Reel donde la nutri anuncia que se puede sumar proteína, colágeno o creatina a un helado en Yogen Früz por tiempo limitado."
 17908958310475739,2026-Q3,2026-09-28,Imagen,1195,3,1198,215,5.57,https://www.instagram.com/p/Dd1EeFiP8mS/,"A todas…feliz lunes. Porque somos multifacéticas pero primero hay que hacer lo más importante 🤭💖
 
-#humor #lunes"
+#humor #lunes",Feliz lunes: primero anda a cagar,Humor,Estreñimiento en situaciones incómodas,,Meme sketch o tendencia,,,Media,Meme de un chihuahua con lentes que dice 'primero anda a cagar'. Chiste sobre ir al baño.
 18133278085742116,2026-Q3,2026-09-29,Carrusel,166,3,169,215,0.79,https://www.instagram.com/p/Dd4GDIAFP1A/,"29SEP | Día contra la pérdida y el desperdicio de alimentos 🍋🍐🫐🍓🥭🍊
 
 En Cáscara, rescatamos lo mejor de la fruta para cuidar tu nutrición y la del planeta. Cambiamos la forma en cómo se hacen los alimentos porque ESA ES LA IDEA 🍏🚀
 
 Y tú ¿sabías que tu producto cáscara rescata fruta?
 
-#upcycling"
+#upcycling",Día contra el desperdicio de alimentos,Fuera del árbol,,Rescate de alimentos y upcycling,Pieza de producto,,,Alta,"Carrusel con frutillas y la etiqueta del producto que dice cuántos gramos de manzana se rescatan, por el día contra el desperdicio. Mensaje institucional de rescate de fruta."
