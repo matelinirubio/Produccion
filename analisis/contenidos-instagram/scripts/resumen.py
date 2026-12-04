@@ -11,6 +11,43 @@ BASE = Path(__file__).resolve().parent.parent
 DATOS = BASE / "datos"
 
 
+# Agrupa propuestas con nombres distintos en una sola línea candidata
+MAPA_SUBTEMA = {
+    "Rescate de alimentos y upcycling": "Rescate de alimentos y sustentabilidad",
+    "Tips de conservación de alimentos": "Rescate de alimentos y sustentabilidad",
+    "Sustentabilidad y medioambiente": "Rescate de alimentos y sustentabilidad",
+    "Puntos de venta (Jumbo, farmacias, tiendas)": "Puntos de venta",
+    "Suplementos: creatina y proteína": "Suplementos, proteína y colágeno",
+    "Educación sobre colágeno": "Suplementos, proteína y colágeno",
+    "Proteínas y rendimiento": "Suplementos, proteína y colágeno",
+    "Proteína y saciedad": "Suplementos, proteína y colágeno",
+    "Suplementos según etapa de vida": "Suplementos, proteína y colágeno",
+    "Cómo leer etiquetas de suplementos": "Suplementos, proteína y colágeno",
+    "Salud de articulaciones": "Suplementos, proteína y colágeno",
+    "Energía y glucosa": "Energía, hábitos y bienestar",
+    "Café y energía": "Energía, hábitos y bienestar",
+    "Ejercicio y alimentación": "Energía, hábitos y bienestar",
+    "Alimentación consciente y ansiedad": "Energía, hábitos y bienestar",
+    "Hábitos y motivación": "Energía, hábitos y bienestar",
+    "Propósitos de año nuevo": "Energía, hábitos y bienestar",
+    "Propósitos 2025": "Energía, hábitos y bienestar",
+    "Eje intestino-cerebro": "Digestión: otros temas",
+    "Salud digestiva femenina": "Digestión: otros temas",
+    "Humor de edad y cuerpo": "Humor de cuerpo, dietas y vida fit",
+    "Humor de tentaciones y propósitos fit": "Humor de cuerpo, dietas y vida fit",
+    "Humor de dietas y ayuno": "Humor de cuerpo, dietas y vida fit",
+    "Humor de colágeno": "Humor de cuerpo, dietas y vida fit",
+    "Humor de contingencia chilena": "Humor de actualidad",
+    "Humor de compras online": "Humor de actualidad",
+}
+MAPA_FORMATO = {
+    "Anuncio de concurso": "Concurso o sorteo",
+    "Juego interactivo": "Juego o votación",
+    "Votación de comunidad": "Juego o votación",
+    "Resumen gráfico del año": "Resumen del año",
+}
+
+
 def cargar():
     filas = []
     for p in sorted(DATOS.glob("estadisticas_*.csv")):
@@ -18,8 +55,13 @@ def cargar():
             if not f.get("rama"):
                 continue
             f["indice"] = float(f["indice_trimestre"]) if f.get("indice_trimestre") else None
-            f["subtema_final"] = f.get("subtema") or (f"{f.get('subtema_propuesto')} (propuesto)" if f.get("subtema_propuesto") else "")
-            f["formato_final"] = f.get("formato") or (f"{f.get('formato_propuesto')} (propuesto)" if f.get("formato_propuesto") else "")
+            sp = MAPA_SUBTEMA.get(f.get("subtema_propuesto") or "", f.get("subtema_propuesto") or "")
+            fp = MAPA_FORMATO.get(f.get("formato_propuesto") or "", f.get("formato_propuesto") or "")
+            if f.get("subtema") == "Concurso":
+                f["formato"], fp = "", "Concurso o sorteo"
+            f["linea_propuesta"] = sp
+            f["subtema_final"] = f.get("subtema") or (f"{sp} (propuesto)" if sp else "")
+            f["formato_final"] = f.get("formato") or (f"{fp} (propuesto)" if fp else "")
             f["anio"] = f["fecha"][:4]
             filas.append(f)
     return filas
@@ -66,15 +108,11 @@ def main():
         tabla(filas, lambda f: f"{f['rama']} · {f['tipo']}", "Por rama y tipo", minimo=3),
         tabla(filas, lambda f: f"{f['anio']} · {f['rama']}", "Por año y rama"),
     ]
-    prop = defaultdict(list)
-    for f in filas:
-        if f.get("subtema_propuesto"):
-            prop[f"Subtema: {f['subtema_propuesto']}"].append(f)
-        if f.get("formato_propuesto"):
-            prop[f"Formato: {f['formato_propuesto']}"].append(f)
-    if prop:
-        partes.append(tabla([f for g in prop.values() for f in g],
-                             lambda f: next(k for k, g in prop.items() if f in g), "Propuestas nuevas (subtemas y formatos)"))
+    partes.append(tabla([f for f in filas if f["linea_propuesta"]], "linea_propuesta",
+                        "Líneas candidatas (subtemas propuestos, agrupados)"))
+    top = sorted(filas, key=lambda f: -(f["indice"] or 0))[:15]
+    partes.append("### Los 15 posts con mayor índice\n\n| Fecha | Pieza | Rama | Subtema | Formato | Índice |\n|---|---|---|---|---|---|\n" + "\n".join(
+        f"| {f['fecha']} | [{f.get('titulo')}]({f['link']}) | {f['rama']} | {f['subtema_final']} | {f['formato_final']} | {f['indice']:.2f} |" for f in top) + "\n")
     conf = defaultdict(int)
     for f in filas:
         conf[f.get("confianza")] += 1
